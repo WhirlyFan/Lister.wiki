@@ -7,10 +7,10 @@
 - Logged-out users are redirected to the landing page, asking the user to sign up/log in. 
 ## 2. Lists
 - Logged-in users can create and delete their own lists.
-- Logged-in users can view all servers they own or are a part of.
+- Logged-in users can view all lists they own or are a part of.
 ## 3. Reviews
 - Logged-in users can create edit and delete reviews on animes.
-- Logged-in users cannot review a server more than once.
+- Logged-in users cannot review an anime more than once.
 
 # Features Coming Soon
 ## 4. Messaging (mail)

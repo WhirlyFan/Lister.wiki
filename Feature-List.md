@@ -12,7 +12,7 @@
 - Logged-in users can create edit and delete reviews on animes.
 - Logged-in users cannot review a server more than once.
 
-Coming Soon
+# Features Coming Soon
 ## 4. Messaging (mail)
 - Logged-in users can create, read, update, and delete messages to other users.
 

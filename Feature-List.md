@@ -25,7 +25,7 @@
 - Logged-in users can delete a friend from their friend list.
 
 # Bonus
-## 6. Search
+## 7. Search
 - A logged-in user can query the API to search for anime based on the title.
-## 7. User Profile
+## 8. User Profile
 - A logged-in user can see their profile and user information as well as lists they've made.

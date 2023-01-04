@@ -16,10 +16,10 @@
 - Logged-in and authenticated users can read, update and delete those anime from lists.
 
 # Features Coming Soon
-## 4. Messaging (mail)
+## 5. Messaging (mail)
 - Logged-in users can create, read, update, and delete messages to other users.
 
-## 5. Friends List
+## 6. Friends List
 - A friends list appears on each user's profile page. 
 - A logged-in user can add friends to their friend list.
 - Logged-in users can delete a friend from their friend list.

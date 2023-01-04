@@ -2,7 +2,7 @@
 ## 1. New account creation, login, logout, guest demo login/logout
 - Users can sign up, log in, and log out.
 - Users can use a demo log-in to try the site.
-- User's cannot use any features without logging in.
+- Users cannot use any features without logging in.
 - Logged-in users are redirected to their direct messages page, with their servers listed on the left.
 - Logged-out users are redirected to the landing page, asking the user to sign up/log in. 
 ## 2. Lists
@@ -11,6 +11,9 @@
 ## 3. Reviews
 - Logged-in users can create edit and delete reviews on animes.
 - Logged-in users cannot review an anime more than once.
+## 4. Animes
+- Logged-in users can create an anime in the database by leaving a review or adding it to a list
+- Logged-in and authenticated users can read, update and delete those anime from lists.
 
 # Features Coming Soon
 ## 4. Messaging (mail)
